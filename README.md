@@ -2,6 +2,13 @@
 
 Permainan **Breakout (Pemecah Balok)** berbasis **C# dan Windows Forms (.NET 10)** yang dirancang menggunakan empat pilar Pemrograman Berorientasi Objek (OOP).
 
+## Identitas & Video Pembuatan
+
+- **Nama:** I Made Saskara Bawa
+- **NRP:** 5025251205
+- **Kelas:** PBO F
+- **Video Pembuatan & Penjelasan OOP (YouTube):** [https://youtu.be/Oa84ipvIQmk](https://youtu.be/Oa84ipvIQmk)
+
 ## Pilar OOP yang Diterapkan
 
 1. **Abstraksi (*Abstraction*)**
